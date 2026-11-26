@@ -1,0 +1,19 @@
+serial,obis,value,status
+MTR-0001,0-0:21.0.1.255,structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}},OK
+MTR-0001,0-0:96.60.0.255,structure{unsigned{0}long_unsigned{30}},OK
+MTR-0002,0-0:21.0.1.255,structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}},OK
+MTR-0002,0-0:96.60.0.255,structure{unsigned{1}long_unsigned{0}},OK
+MTR-0003,0-0:21.0.1.255,structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}},OK
+MTR-0003,0-0:96.60.0.255,structure{unsigned{0}long_unsigned{30}},OK
+MTR-0004,0-0:21.0.1.255,structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}},OK
+MTR-0004,0-0:96.60.0.255,structure{unsigned{1}long_unsigned{0}},OK
+MTR-0005,0-0:21.0.1.255,structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}},OK
+MTR-0005,0-0:96.60.0.255,,ERROR
+MTR-0006,0-0:21.0.1.255,structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}},OK
+MTR-0006,0-0:96.60.0.255,structure{unsigned{1}long_unsigned{0}},OK
+MTR-0007,0-0:21.0.1.255,structure{unsigned{3}array{}},OK
+MTR-0007,0-0:96.60.0.255,structure{unsigned{0}long_unsigned{30}},OK
+MTR-0008,0-0:21.0.1.255,structure{unsigned{3}array{}},OK
+MTR-0008,0-0:96.60.0.255,structure{unsigned{1}long_unsigned{0}},OK
+MTR-0009,0-0:21.0.1.255,structure{unsigned{3}array{}},OK
+MTR-0009,0-0:96.60.0.255,structure{unsigned{0}long_unsigned{30}},OK

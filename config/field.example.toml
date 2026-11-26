@@ -1,0 +1,39 @@
+# field.example.toml — EXAMPLE configuration. Object codes and values are ILLUSTRATIVE: use the objects
+# and data-notation values documented by your meter manufacturer and accepted by your head-end system.
+
+serial_pattern = "^[A-Z0-9-]{4,20}$"
+
+[[targets]]
+name = "display_list"
+obis = "0-0:21.0.1.255"          # display readout object (illustrative)
+class_id = 7
+attribute = 3
+value = "structure{unsigned{5}array{octet_string{01 00 01 08 00 FF}}}"
+
+[[targets]]
+name = "backlight"
+obis = "0-0:96.60.0.255"         # manufacturer-specific object (illustrative)
+class_id = 1
+attribute = 2
+value = "structure{unsigned{0}long_unsigned{30}}"
+
+[results]                        # how the Get result export is read
+kind = "columns"                 # or "packed": one text field split by `separator`, fields by position
+delimiter = ","
+serial = "serial"
+obis = "obis"
+value = "value"
+status = "status"
+ok_status = ["OK", "SUCCESS", "0"]
+
+[template]                       # XML element names of the task file accepted by the head-end
+root = "cycles"
+cycle = "cycle"
+device = "device"
+device_attr = "sn"
+get = "get"
+set = "set"
+immediate = "true"
+repeat = "1"
+period = "1"
+max_devices_per_cycle = 200
